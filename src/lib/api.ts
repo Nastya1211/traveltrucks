@@ -1,5 +1,12 @@
 import axios from "axios";
-import type { Camper, CampersFilters, CampersResponse } from "@/types/camper";
+import type {
+  CamperDetails,
+  CampersFilters,
+  CampersResponse,
+  Review,
+  BookingData,
+  BookingResponse,
+} from "@/types/camper";
 
 export const CAMPERS_PER_PAGE = 4;
 
@@ -30,7 +37,23 @@ export async function fetchCampers(
   }
 }
 
-export async function fetchCamperById(id: string): Promise<Camper> {
-  const { data } = await api.get<Camper>(`/campers/${id}`);
+export async function fetchCamperById(id: string): Promise<CamperDetails> {
+  const { data } = await api.get<CamperDetails>(`/campers/${id}`);
+  return data;
+}
+
+export async function fetchCamperReviews(id: string): Promise<Review[]> {
+  const { data } = await api.get<Review[]>(`/campers/${id}/reviews`);
+  return data;
+}
+
+export async function createBooking(
+  camperId: string,
+  body: BookingData,
+): Promise<BookingResponse> {
+  const { data } = await api.post<BookingResponse>(
+    `/campers/${camperId}/booking-requests`,
+    body,
+  );
   return data;
 }

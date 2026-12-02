@@ -1,0 +1,76 @@
+.card {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.text {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--gray);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.input {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: var(--inputs);
+  font: inherit;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--button);
+}
+
+.invalid,
+.invalid:focus {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.error {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--error);
+}
+
+.button {
+  height: 56px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 200px;
+  background: var(--button);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--main);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

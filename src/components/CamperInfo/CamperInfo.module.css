@@ -1,0 +1,93 @@
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--badges);
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.rating,
+.location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating {
+  text-decoration: underline;
+}
+
+.star {
+  color: var(--rating);
+}
+
+.price {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.description {
+  margin-top: 24px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--gray);
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.badges li {
+  padding: 12px 18px;
+  border-radius: 100px;
+  background: var(--border);
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.table {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.row:first-child {
+  margin-top: 0;
+}

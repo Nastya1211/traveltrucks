@@ -1,0 +1,18 @@
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 48px 64px 96px;
+}
+
+.top {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.bottom {
+  display: flex;
+  gap: 24px;
+  margin-top: 80px;
+  align-items: flex-start;
+}

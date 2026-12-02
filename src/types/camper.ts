@@ -32,3 +32,31 @@ export type CampersFilters = {
   engine?: string;
   transmission?: string;
 };
+
+export type GalleryImage = {
+  id: string;
+  thumb: string;
+  original: string;
+  order: number;
+};
+
+export type CamperDetails = Camper & {
+  gallery: GalleryImage[];
+};
+
+export type Review = {
+  id: string;
+  reviewer_name: string;
+  reviewer_rating: number;
+  comment: string;
+  createdAt: string;
+};
+
+export type BookingData = {
+  name: string;
+  email: string;
+};
+
+export type BookingResponse = {
+  message: string;
+};
