@@ -7,10 +7,9 @@
 }
 
 .logo {
+  display: flex;
+  align-items: center;
   justify-self: start;
-  font-weight: 700;
-  font-size: 20px;
-  color: var(--dark);
 }
 
 .logo span {

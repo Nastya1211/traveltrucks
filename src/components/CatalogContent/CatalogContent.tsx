@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { IoClose } from "react-icons/io5";
 import CamperCard from "@/components/CamperCard/CamperCard";
 import Filters from "@/components/Filters/Filters";
+import Icon from "@/components/Icon/Icon";
 import Loader from "@/components/Loader/Loader";
 import { useCampers } from "@/hooks/useCampers";
 import type { CampersFilters } from "@/types/camper";
@@ -39,7 +39,13 @@ export default function CatalogContent() {
 
         {!isLoading && !isError && campers.length === 0 && (
           <div className={css.empty}>
-            <Image src="/svg/no-campers.svg" alt="" width={440} height={240} />
+            <Image
+              src="/svg/no-campers.svg"
+              alt=""
+              width={488}
+              height={463}
+              className={css.emptyImage}
+            />
             <h2 className={css.emptyTitle}>No campers found</h2>
             <p className={css.emptyText}>
               We couldn&apos;t find any campers that match your filters. Try
@@ -51,7 +57,7 @@ export default function CatalogContent() {
                 className={css.outline}
                 onClick={handleReset}
               >
-                <IoClose /> Clear filters
+                <Icon name="close" width={12} height={12} /> Clear filters
               </button>
               <button
                 type="button"
@@ -66,8 +72,12 @@ export default function CatalogContent() {
 
         {campers.length > 0 && (
           <ul className={css.list}>
-            {campers.map((camper) => (
-              <CamperCard key={camper.id} camper={camper} />
+            {campers.map((camper, index) => (
+              <CamperCard
+                key={camper.id}
+                camper={camper}
+                priority={index < 4}
+              />
             ))}
           </ul>
         )}

@@ -117,4 +117,9 @@
   border: 1px solid var(--border);
   background: var(--white);
   color: var(--dark);
+  transition: border-color 0.2s ease;
+}
+
+.clear:hover {
+  border: 1px solid rgba(109, 123, 117, 1);
 }

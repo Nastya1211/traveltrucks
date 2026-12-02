@@ -1,14 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FaStar } from "react-icons/fa";
-import { FiMap } from "react-icons/fi";
-import { BsFuelPump, BsCarFront } from "react-icons/bs";
-import { LuNetwork } from "react-icons/lu";
+import Icon from "@/components/Icon/Icon";
 import { ENGINES, FORMS, TRANSMISSIONS, getLabel } from "@/lib/constants";
 import type { Camper } from "@/types/camper";
 import css from "./CamperCard.module.css";
 
-export default function CamperCard({ camper }: { camper: Camper }) {
+type Props = {
+  camper: Camper;
+  priority?: boolean;
+};
+
+export default function CamperCard({ camper, priority = false }: Props) {
   return (
     <li className={css.card}>
       <Image
@@ -17,6 +19,7 @@ export default function CamperCard({ camper }: { camper: Camper }) {
         alt={camper.name}
         width={219}
         height={240}
+        priority={priority}
       />
       <div className={css.info}>
         <div className={css.top}>
@@ -25,26 +28,26 @@ export default function CamperCard({ camper }: { camper: Camper }) {
         </div>
         <div className={css.meta}>
           <span className={css.rating}>
-            <FaStar className={css.star} />
+            <Icon name="rating" width={16} height={16} className={css.star} />
             {camper.rating}({camper.totalReviews} Reviews)
           </span>
           <span className={css.location}>
-            <FiMap />
+            <Icon name="map" width={16} height={16} />
             {camper.location}
           </span>
         </div>
         <p className={css.description}>{camper.description}</p>
         <ul className={css.badges}>
           <li>
-            <BsFuelPump />
+            <Icon name="petrol" />
             {getLabel(ENGINES, camper.engine)}
           </li>
           <li>
-            <LuNetwork />
+            <Icon name="automatic" />
             {getLabel(TRANSMISSIONS, camper.transmission)}
           </li>
           <li>
-            <BsCarFront />
+            <Icon name="alcove" />
             {getLabel(FORMS, camper.form)}
           </li>
         </ul>

@@ -1,5 +1,4 @@
-import { FaStar } from "react-icons/fa";
-import { FiMap } from "react-icons/fi";
+import Icon from "@/components/Icon/Icon";
 import { ENGINES, FORMS, TRANSMISSIONS, getLabel } from "@/lib/constants";
 import type { CamperDetails } from "@/types/camper";
 import css from "./CamperInfo.module.css";
@@ -41,11 +40,11 @@ export default function CamperInfo({ camper }: { camper: CamperDetails }) {
         <h1 className={css.name}>{camper.name}</h1>
         <div className={css.meta}>
           <span className={css.rating}>
-            <FaStar className={css.star} />
+            <Icon name="rating" width={16} height={16} className={css.star} />
             {camper.rating}({camper.totalReviews} Reviews)
           </span>
           <span className={css.location}>
-            <FiMap />
+            <Icon name="map" width={16} height={16} />
             {camper.location}
           </span>
         </div>

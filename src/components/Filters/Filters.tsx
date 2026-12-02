@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { FiMap } from "react-icons/fi";
-import { IoClose } from "react-icons/io5";
+import Icon from "@/components/Icon/Icon";
 import { ENGINES, FORMS, TRANSMISSIONS } from "@/lib/constants";
 import type { CampersFilters } from "@/types/camper";
 import css from "./Filters.module.css";
@@ -64,7 +63,7 @@ export default function Filters({ onSearch, onReset }: Props) {
         Location
       </label>
       <div className={css.locationField}>
-        <FiMap />
+        <Icon name="map" />
         <input
           id="location"
           type="text"
@@ -101,7 +100,7 @@ export default function Filters({ onSearch, onReset }: Props) {
         Search
       </button>
       <button type="button" className={css.clear} onClick={onReset}>
-        <IoClose /> Clear filters
+        <Icon name="close" width={12} height={12} /> Clear filters
       </button>
     </form>
   );

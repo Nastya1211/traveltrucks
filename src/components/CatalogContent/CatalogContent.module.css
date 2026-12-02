@@ -1,5 +1,6 @@
 .section {
   display: flex;
+  align-items: flex-start;
   gap: 64px;
   max-width: 1440px;
   margin: 0 auto;
@@ -24,24 +25,37 @@
   margin: 48px auto 0;
   border: 1px solid var(--border);
   border-radius: 200px;
-  background: var(--white);
+  background: none;
   font-size: 16px;
   font-weight: 500;
+  transition: border-color 0.2s ease;
+}
+
+.loadMore:hover {
+  border: 1px solid rgba(109, 123, 117, 1);
 }
 
 .empty {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 840px;
-  padding-top: 120px;
+  justify-content: flex-end;
+  height: 840px;
+  padding: 24px 24px 161px;
   border-radius: 20px;
   background: var(--badges);
   text-align: center;
 }
 
+.emptyImage {
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+}
+
 .emptyTitle {
-  margin-top: 40px;
+  margin-top: 32px;
   font-size: 20px;
   font-weight: 600;
   line-height: 24px;
@@ -49,7 +63,7 @@
 
 .emptyText {
   max-width: 420px;
-  margin-top: 16px;
+  margin-top: 12px;
   font-size: 16px;
   line-height: 24px;
   font-weight: 500;
@@ -58,7 +72,7 @@
 .emptyActions {
   display: flex;
   gap: 16px;
-  margin-top: 40px;
+  margin-top: 32px;
 }
 
 .outline,
