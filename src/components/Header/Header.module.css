@@ -1,0 +1,37 @@
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 24px 48px;
+  background: var(--badges);
+}
+
+.logo {
+  justify-self: start;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--dark);
+}
+
+.logo span {
+  color: var(--text);
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.link {
+  font-size: 16px;
+  color: var(--button);
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: var(--dark);
+}
+
+.active {
+  color: var(--dark);
+}
