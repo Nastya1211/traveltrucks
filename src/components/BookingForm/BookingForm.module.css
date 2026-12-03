@@ -78,3 +78,24 @@
   opacity: 0.6;
   cursor: not-allowed;
 }
+
+@media (max-width: 1279.98px) {
+  .card {
+    flex: none;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: 16px;
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1279.98px) {
+  .button {
+    align-self: center;
+    width: 100%;
+    max-width: 320px;
+  }
+}

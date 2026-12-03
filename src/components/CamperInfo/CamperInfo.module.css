@@ -91,3 +91,31 @@
 .row:first-child {
   margin-top: 0;
 }
+
+@media (max-width: 1279.98px) {
+  .info {
+    flex: none;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: 16px;
+  }
+
+  .name,
+  .price {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .meta {
+    flex-wrap: wrap;
+  }
+
+  .badges li {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+}

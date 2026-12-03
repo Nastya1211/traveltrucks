@@ -34,3 +34,45 @@
 .active {
   color: var(--dark);
 }
+
+.burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--dark);
+}
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 20px 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    grid-template-columns: 1fr auto;
+    padding: 16px 20px;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .menu {
+    display: none;
+    grid-column: 1 / -1;
+  }
+
+  .open {
+    display: block;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 16px;
+  }
+}

@@ -123,3 +123,34 @@
 .clear:hover {
   border: 1px solid rgba(109, 123, 117, 1);
 }
+
+@media (max-width: 1279.98px) {
+  .form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 24px;
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .locationLabel,
+  .locationField,
+  .title,
+  .search,
+  .clear {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .form {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .form {
+    width: 300px;
+  }
+}

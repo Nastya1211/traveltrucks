@@ -49,3 +49,12 @@
     transform: rotate(360deg);
   }
 }
+
+@media (max-width: 767px) {
+  .box {
+    width: calc(100% - 32px);
+    height: auto;
+    min-height: 240px;
+    padding: 32px 24px;
+  }
+}

@@ -35,3 +35,24 @@
 .thumbs :global(.swiper-slide-thumb-active) .thumbImage {
   border-color: var(--text);
 }
+
+@media (max-width: 1279.98px) {
+  .gallery {
+    width: 100%;
+  }
+
+  .main {
+    width: 100%;
+    height: auto;
+  }
+
+  .mainImage {
+    height: auto;
+    aspect-ratio: 638 / 505;
+  }
+
+  .thumbImage {
+    height: auto;
+    aspect-ratio: 1;
+  }
+}

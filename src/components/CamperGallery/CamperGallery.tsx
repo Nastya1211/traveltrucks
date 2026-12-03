@@ -44,7 +44,10 @@ export default function CamperGallery({ images, name }: Props) {
         className={css.thumbs}
         modules={[FreeMode, Thumbs]}
         onSwiper={setThumbsSwiper}
-        spaceBetween={20}
+        breakpoints={{
+          0: { spaceBetween: 8 },
+          601: { spaceBetween: 20 },
+        }}
         slidesPerView={4}
         freeMode
         watchSlidesProgress
